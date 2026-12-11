@@ -7,7 +7,10 @@
 // Print standing on the lip (Z up). The dovetail profile is constant in Z,
 // so it needs no supports. Units are millimetres.
 //
-//   openscad -o cylinder.stl spice-cylinder.scad
+//   openscad -o cylinder-v1.stl spice-cylinder-v1.scad
+
+/* [Version] */
+version = 1; // overall height 89.4 mm
 
 /* [Jar] */
 jar_diameter = 45;    // glass diameter, Morrisons and Schwartz round jars
@@ -82,6 +85,7 @@ assert(male_half(-dt_embed) > 1, "embed pinched the male");
 assert(abs((slot_half(dt_end_gap) - male_half(dt_depth)) - (dt_gap - male_extra)) < 1e-6, "tip clearance");
 assert(abs((slot_half(x_mouth()) - male_half(dt_face_gap)) - (dt_gap - male_extra)) < 1e-6, "mouth clearance");
 
+echo(Version = version);
 echo(Bore_mm = bore);
 echo(Height_mm = height);
 echo(Cavity_mm = height - floor_thickness);
