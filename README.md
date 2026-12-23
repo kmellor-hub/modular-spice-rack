@@ -1,6 +1,8 @@
 # Spice cylinder
 
-One vertical holder for a round Morrisons or Schwartz spice jar. Print one cylinder per jar. The bore is **46.6 mm** on every version: 45 mm glass plus 0.8 mm radial clearance on each side.
+One holder for a round Morrisons or Schwartz spice jar. Print one cylinder per jar. The bore is **46.6 mm** on every version: 45 mm glass plus 0.8 mm radial clearance on each side.
+
+**Print stand v1** with each cylinder if you want the jar held at 30° on the worktop. Open `stand-v1.3mf` in Bambu Studio. The stand uses the same dovetail as cylinder v5.
 
 **Print v5.** Same 59.4 mm height as v4. The groove is the same size as the tongue. Open `cylinder-v5.3mf` in Bambu Studio. `cylinder-v5.stl` is the same mesh. `fit-reference-v5.stl` is two v5 cylinders already slid together, for checking the joint.
 
@@ -29,6 +31,16 @@ Tongues sit opposite tongues. Turn one cylinder by **45°** (135°, 225°, and 3
 
 Seated, the centres are 55.4 mm apart. The tongue and groove sides match. The flat tongue tip still stops 0.40 mm short of the other wall, and the flat jaw tips stop 0.30 mm short, because that wall is curved and a zero gap there would make the corners dig in. The joint holds them sideways and still slides along the height, so sit the row on the counter.
 
+## Stand
+
+`spice-stand-v1.scad` is one stand for one v5 cylinder. The cylinder axis sits **30° above horizontal**, opening uphill. The lip inside the cylinder stops the jar sliding out.
+
+The stand has one tongue, the same size as the cylinder tongue. Turn the cylinder so one of its grooves faces that tongue, then slide the cylinder downhill until the lip meets the stop. The groove is the same line-to-line fit as two v5 cylinders.
+
+The base is 188 × 96 mm. With a jar in the cylinder, the combined centre of mass stays well inside that base, including a heavy jar with its weight high in the glass.
+
+Print the stand with the base on the bed, in PETG, with no supports. `stand-fit-v1.stl` is the stand with a cylinder already slid on, for checking the joint. It is not the print file.
+
 ## Print
 
 - **Material:** PETG.
@@ -40,6 +52,7 @@ v5 is a line-to-line fit. If the printed joint will not slide, raise `dt_gap` by
 
 ```
 openscad -o cylinder-v5.stl spice-cylinder-v5.scad
+openscad -o stand-v1.stl spice-stand-v1.scad
 ```
 
 Jar diameter, clearance, jar height, wall, and the dovetail sizes are the parameters at the top of the `.scad` file. `version` is there too.
