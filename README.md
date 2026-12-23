@@ -2,7 +2,7 @@
 
 One holder for a round Morrisons or Schwartz spice jar. Print one cylinder per jar. The bore is **46.6 mm** on every version: 45 mm glass plus 0.8 mm radial clearance on each side.
 
-**Print stand v3** with each cylinder if you want the jar held at 30° on the worktop. Open `stand-v3.3mf` in Bambu Studio. The stand uses the same dovetail as cylinder v5. v3 has no separate base plate. The mounting foot is 75 × 46 mm.
+**Print stand v4** with each cylinder if you want the jar held at 30° on the worktop. Open `stand-v4.3mf` in Bambu Studio. The stand uses the same dovetail as cylinder v5. v4 is a tripod: three feet on the worktop, with legs that taper up to a slim rail.
 
 **Print v5.** Same 59.4 mm height as v4. The groove is the same size as the tongue. Open `cylinder-v5.3mf` in Bambu Studio. `cylinder-v5.stl` is the same mesh. `fit-reference-v5.stl` is two v5 cylinders already slid together, for checking the joint.
 
@@ -33,13 +33,13 @@ Seated, the centres are 55.4 mm apart. The tongue and groove sides match. The fl
 
 ## Stand
 
-`spice-stand-v3.scad` is one stand for one v5 cylinder. The cylinder axis sits **30° above horizontal**, opening uphill. The lip inside the cylinder stops the jar sliding out.
+`spice-stand-v4.scad` is one stand for one v5 cylinder. The cylinder axis sits **30° above horizontal**, opening uphill. The lip inside the cylinder stops the jar sliding out.
 
 The stand has one tongue, the same size as the cylinder tongue. Turn the cylinder so one of its grooves faces that tongue, then slide the cylinder downhill until the lip meets the small stopper at the back. The groove is the same line-to-line fit as two v5 cylinders.
 
-There is no separate base plate. The mounting wedge is the foot: 75 mm long and 46 mm wide. With a jar in the cylinder, the combined centre of mass stays inside that foot, including a heavy jar with its weight high in the glass.
+The stand is a tripod. The rail under the cylinder is 16 mm wide. Two front legs taper down and out to feet, and the low back of the rail is the third foot. With a jar in the cylinder, the combined centre of mass stays inside those three feet.
 
-Print the stand with the foot on the bed, in PETG, with no supports. `stand-fit-v3.stl` is the stand with a cylinder already slid on, for checking the joint. It is not the print file.
+Print the stand with the feet on the bed, in PETG. `stand-fit-v4.stl` is the stand with a cylinder already slid on, for checking the joint. It is not the print file.
 
 ## Print
 
@@ -52,7 +52,7 @@ v5 is a line-to-line fit. If the printed joint will not slide, raise `dt_gap` by
 
 ```
 openscad -o cylinder-v5.stl spice-cylinder-v5.scad
-openscad -o stand-v3.stl spice-stand-v3.scad
+openscad -o stand-v4.stl spice-stand-v4.scad
 ```
 
 Jar diameter, clearance, jar height, wall, and the dovetail sizes are the parameters at the top of the `.scad` file. `version` is there too.
