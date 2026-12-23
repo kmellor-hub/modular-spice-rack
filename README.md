@@ -2,7 +2,7 @@
 
 One holder for a round Morrisons or Schwartz spice jar. Print one cylinder per jar. The bore is **46.6 mm** on every version: 45 mm glass plus 0.8 mm radial clearance on each side.
 
-**Print stand v6** with a single cylinder if you want the jar held at 30° on the worktop. Open `stand-v6.3mf` in Bambu Studio. For two joined cylinders, print one `stand-v6.3mf` and one `stand-female-v2.3mf`. The feet are 54.0 mm wide, so the two stands sit side by side.
+**Print stand v7** with a single cylinder if you want the jar held at 30° on the worktop. Open `stand-v7.3mf` in Bambu Studio. For two joined cylinders, print one `stand-v7.3mf` and one `stand-female-v2.3mf`. The feet are 54.0 mm wide, so the two stands sit side by side.
 
 **Print v6.** Same 59.4 mm height as v5. The tongue seats on the groove floor, and the groove sides still match the tongue. Open `cylinder-v6.3mf` in Bambu Studio. `cylinder-v6.stl` is the same mesh. `fit-reference-v6.stl` is two v6 cylinders already slid together, for checking the joint.
 
@@ -33,15 +33,15 @@ Seated, the centres are 55.0 mm apart. The tongue tip sits on the groove floor, 
 
 ## Stand
 
-`spice-stand-v6.scad` is the male stand for one v6 cylinder. The cylinder axis sits **30° above horizontal**, opening uphill. The lip inside the cylinder stops the jar sliding out.
+`spice-stand-v7.scad` is the male stand for one v6 cylinder. The cylinder axis sits **30° above horizontal**, opening uphill. The lip inside the cylinder stops the jar sliding out.
 
-The male stand has one tongue, the same size as the cylinder tongue. Turn the cylinder so one of its grooves faces that tongue, then slide the cylinder downhill until the lip meets the small stopper at the back.
+The male stand tongue is 0.05 mm narrower on each side than the cylinder tongue, so a printed cylinder can slide on. The tip still seats on the groove floor. Turn the cylinder so one of its grooves faces that tongue, then slide the cylinder downhill until the lip meets the small stopper at the back.
 
 `spice-stand-female-v2.scad` is the matching stand with a groove instead of a tongue. Turn the cylinder so one of its tongues faces that groove. Use the female stand on the second cylinder of a joined pair. One cylinder is turned so a groove faces down, and the other so a tongue faces down. Those two turns also put a tongue opposite a groove between the cylinders, so the pair can slide together.
 
 Both stands are tripods with feet 54.0 mm wide. Two joined cylinders sit 55.0 mm apart, so the stands clear each other by 1 mm.
 
-Print each stand with the feet on the bed, in PETG. `stand-fit-v6.stl` and `stand-female-fit-v2.stl` show a cylinder already slid on. They are not the print files.
+Print each stand with the feet on the bed, in PETG. `stand-fit-v7.stl` and `stand-female-fit-v2.stl` show a cylinder already slid on. They are not the print files.
 
 ## Print
 
@@ -54,7 +54,7 @@ v6 seats the tongue on the groove floor. If the printed joint will not slide, ra
 
 ```
 openscad -o cylinder-v6.stl spice-cylinder-v6.scad
-openscad -o stand-v6.stl spice-stand-v6.scad
+openscad -o stand-v7.stl spice-stand-v7.scad
 openscad -o stand-female-v2.stl spice-stand-female-v2.scad
 ```
 
